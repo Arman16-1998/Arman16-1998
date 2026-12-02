@@ -110,6 +110,7 @@ RTSP camera health checks: stream availability, stability testing, transport dia
 ![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
 ![Pyrus](https://img.shields.io/badge/Pyrus-2F9E44?style=flat-square)
+![Intercom](https://img.shields.io/badge/Intercom-6AFDEF?style=flat-square&logo=intercom&logoColor=black)
 
 ## 📊 GitHub Stats
 
